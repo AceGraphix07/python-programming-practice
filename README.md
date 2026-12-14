@@ -2,7 +2,7 @@ Python Programming Practice
 
 A collection of Python exercises focused on building programming fundamentals through practical problem-solving.
 
-This repository documents my progress in Python, from core language concepts to algorithms, data processing, and object-oriented programming. Each exercise is intended to demonstrate the reasoning behind a solution, not just produce an output.
+This repository documents my progress in Python, from core language concepts to algorithms, data processing, and object-oriented programming. Each exercise is designed to demonstrate the reasoning behind a solution, not just produce an output.
 
 Topics Covered
 
@@ -10,11 +10,12 @@ Topics Covered
 - Algorithms: Recursion, prime-number checking, and finding the second-largest distinct value.
 - String Processing: Character-frequency counting with dictionaries.
 - Data Analysis: Summarizing student results and financial transactions.
-- Object-Oriented Programming: Classes, instance state, methods, and basic encapsulation.
+- Object-Oriented Programming: Classes, instance state, methods, validation, and basic encapsulation.
 
 Project Structure
 
 python-programming-practice/
+├── README.md
 ├── algorithms/
 │   ├── factorial.py
 │   ├── prime_checker.py
@@ -41,34 +42,59 @@ File| Description| Concepts
 "transaction_analysis.py"| Separates income and expenses and calculates totals and net balance.| Lists, conditionals, iteration, arithmetic
 "oop_bank_app.py"| Models a simple bank account with deposit and withdrawal operations.| Classes, objects, methods, validation, encapsulation
 
-Running an Exercise
+Requirements
 
-Python 3 is required.
+- Python 3.10 or later.
+- Git (optional, for cloning the repository).
+
+The exercises use Python's standard library and do not require external packages.
+
+Running an Exercise
 
 Clone the repository:
 
 git clone https://github.com/AceGraphix07/python-programming-practice.git
+
+Navigate into the project directory:
+
 cd python-programming-practice
 
-Run an individual file from the repository root. For example:
+Run an individual exercise from the repository root:
 
 python algorithms/factorial.py
 
-On systems where the Python 3 command is "python3", use:
+If your system uses "python3" instead:
 
 python3 algorithms/factorial.py
 
-Each exercise is independent and can be run on its own.
+Each exercise is independent and can be executed separately.
+
+Testing
+
+The current exercises include example-based checks within their respective Python files.
+
+A formal automated test suite has not yet been added. Automated testing and broader edge-case coverage are potential future improvements.
 
 Learning Approach
 
-The solutions emphasize clear control flow and fundamental programming logic. Where appropriate, the exercises also explore refinements such as input validation, edge-case handling, reusable functions, and algorithmic complexity.
+The solutions emphasize:
 
-The repository will grow incrementally as more exercises are completed and reviewed. Existing solutions may be refined as my understanding develops.
+- Clear and readable code.
+- Logical problem-solving.
+- Reusable functions and appropriate data structures.
+- Input validation and edge-case handling.
+- Understanding time and space complexity where relevant.
+- Applying object-oriented programming concepts.
+
+Solutions may be refined as my understanding develops and new concepts are introduced.
 
 Project Status
 
-In Progress. The initial collection contains eight reviewed Python exercises. Further improvements and exercises will be added over time.
+In Progress
+
+The initial collection contains eight reviewed Python exercises. More exercises, improvements, and professional development practices will be introduced incrementally.
+
+This is a learning and practice repository. Its examples are educational and are not intended to represent production-ready applications.
 
 ---
 
